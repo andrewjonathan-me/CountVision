@@ -56,10 +56,10 @@ Built as a portfolio project demonstrating expertise in **Computer Vision**, **D
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                     CountVision System                       │
+│                     CountVision System                      │
 ├─────────────────────┬───────────────────────────────────────┤
 │                     │                                       │
-│   React Frontend    │         FastAPI Backend                │
+│   React Frontend    │         FastAPI Backend               │
 │   (Port 5173)       │         (Port 8000)                   │
 │                     │                                       │
 │  ┌───────────────┐  │  ┌─────────────────────────────────┐  │
@@ -69,13 +69,13 @@ Built as a portfolio project demonstrating expertise in **Computer Vision**, **D
 │  │  Analytics    │──┼──│  GET  /stats/{id}               │  │
 │  │  Tracker List │──┼──│  POST /control/{id}/focus       │  │
 │  └───────────────┘  │  └──────────┬──────────────────────┘  │
-│                     │             │                          │
+│                     │             │                         │
 │                     │  ┌──────────▼──────────────────────┐  │
-│                     │  │  VideoProcessor Engine           │  │
-│                     │  │  ├─ YOLO11n-Pose Detection       │  │
-│                     │  │  ├─ ByteTrack Tracking           │  │
-│                     │  │  ├─ Re-ID Logic                  │  │
-│                     │  │  └─ Frame Rendering              │  │
+│                     │  │  VideoProcessor Engine          │  │
+│                     │  │  ├─ YOLO11n-Pose Detection      │  │
+│                     │  │  ├─ ByteTrack Tracking          │  │
+│                     │  │  ├─ Re-ID Logic                 │  │
+│                     │  │  └─ Frame Rendering             │  │
 │                     │  └─────────────────────────────────┘  │
 └─────────────────────┴───────────────────────────────────────┘
 ```
